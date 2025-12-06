@@ -2,7 +2,7 @@
 
 ## Descrizione del Progetto
 
-**Resistance Training Planner** è un sistema gestionale sviluppato in Java e progettato per supportare Personal Trainer (PT) e Atleti nella creazione, modifica e visualizzazione di schede di allenamento personalizzate. L’applicazione funziona tramite interfaccia a riga di comando ed è pensata per essere semplice, estendibile e facilmente utilizzabile in contesto universitario o didattico.
+**Resistance Training Planner** è un sistema gestionale sviluppato in Java e progettato per supportare Personal Trainer (PT) e Atleti nella creazione, modifica e visualizzazione di schede di allenamento personalizzate. L’applicazione funziona tramite interfaccia a riga di comando ed è pensata per essere semplice, estendibile e facilmente utilizzabile.
 
 Il progetto utilizza:
 
